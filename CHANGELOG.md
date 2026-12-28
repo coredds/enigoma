@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Minimum Go version is now 1.26 (was 1.24); CI tests Go 1.26 and 1.27.
+- Updated Bubble Tea, Lip Gloss, x/ansi and their dependencies. This replaces
+  golang.org/x/sys and golang.org/x/text versions that had known vulnerabilities
+  (not reachable from enigoma).
+
 ## [0.7.0] - 2026-11-02
 
 This release fixes rotor stepping and replaces the public API and the
