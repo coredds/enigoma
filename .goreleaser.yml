@@ -75,7 +75,7 @@ release:
     
     ```bash
     # Install with Go
-    go install github.com/coredds/enigoma/cmd/enigoma@{{.Version}}
+    go install github.com/coredds/enigoma/cmd/enigoma@{{.Tag}}
     
     # Or download the binary for your platform below
     ```
