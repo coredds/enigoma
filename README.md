@@ -1,6 +1,6 @@
 # enigoma
 
-[![Version](https://img.shields.io/badge/version-0.7.0-blue.svg)](https://github.com/coredds/enigoma/releases)
+[![Version](https://img.shields.io/badge/version-0.8.0-blue.svg)](https://github.com/coredds/enigoma/releases)
 [![Go Reference](https://pkg.go.dev/badge/github.com/coredds/enigoma.svg)](https://pkg.go.dev/github.com/coredds/enigoma)
 [![CI](https://github.com/coredds/enigoma/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/coredds/enigoma/actions/workflows/ci.yml)
 [![Go Version](https://img.shields.io/badge/go-1.26+-blue.svg)](https://golang.org)
